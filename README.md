@@ -1,17 +1,43 @@
 # Idiomas
 
-# Web Interactiva: Idiomas
+# El Sonido de los Idiomas
 
-Plataforma educativa y lúdica adaptativa estructurada en múltiples módulos interactivos para el aprendizaje de idiomas.
+Una aplicación web interactiva y ligera diseñada para entrenar el oído y poner a prueba la capacidad de reconocimiento de diferentes lenguas mediante muestras de audio en tiempo real.
 
-## Descripción
-Entorno interactivo enfocado en el procesamiento y reproducción multicanal de audio. Combina componentes de interfaz modular con dinámicas de ejercitación auditiva y visual para reforzar el aprendizaje de vocabulario y fonética.
+---
 
-## Tecnologías y Herramientas
-* **p5.js:** Control del canvas, animaciones y módulos gráficos.
-* **p5.sound:** Manejo de audio multicanal, reproducción dinámica y sincronización.
-* **JavaScript:** Arquitectura modular para el intercambio de contenido entre lecciones.
+## Tecnologías Utilizadas
+
+- **HTML5 & CSS3:** Interfaz moderna, accesible y totalmente responsiva (Mobile-First) con soporte nativo de SVG Data-URIs.
+- **JavaScript (ES6+):** Lógica del juego, manejo de temporizadores dinámicos e interacción con la API nativa de Audio (`HTMLAudioElement`).
+- **GitHub Pages:** Despliegue estático de alta velocidad.
+
+---
+
+## ¿Cómo Funciona la Web?
+
+La aplicación cuenta con dos modos de interacción principales:
+
+1. **Modo Entrenamiento:** Permite explorar libremente el panel de idiomas. Al hacer clic en la tarjeta de cualquier país/región, se reproduce su correspondiente muestra de audio local en formato `.wav`.
+2. **Modo Desafío:** 
+   - El sistema selecciona aleatoriamente un idioma y reproduce su audio sin revelar el origen.
+   - Se activa un **temporizador dinámico de 10 segundos** visualizado mediante una barra de progreso.
+   - El usuario debe seleccionar la bandera correspondiente antes de que el tiempo se agote.
+   - Otorga retroalimentación visual inmediata (tarjetas verdes/rojas) y un contador de puntuación acumulativa.
+
+---
 
 ## Estructura del Proyecto
-* `sketch.js`: Control de flujos de navegación y motor del juego.
-* `assets/`: Archivos de audio multicanal y recursos visuales.
+
+```text
+.
+├── index.html        # Estructura, estilos CSS y lógica de JavaScript
+└── sonidos/          # Muestras de audio locales en formato .wav
+    ├── aleman.wav
+    ├── castellano.wav
+    ├── catalan.wav
+    ├── chino.wav
+    ├── frances.wav
+    ├── italiano.wav
+    ├── portugues.wav
+    └── vasco.wav
