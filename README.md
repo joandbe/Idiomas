@@ -4,6 +4,12 @@
 
 Una aplicación web interactiva y ligera diseñada para entrenar el oído y poner a prueba la capacidad de reconocimiento de diferentes lenguas mediante muestras de audio en tiempo real.
 
+## Demo
+
+[![El Sonido de los Idiomas en uso: modo entrenamiento y modo desafío](demo/demo.gif)](demo/demo.mp4)
+
+[Ver el video completo (MP4)](demo/demo.mp4)
+
 ---
 
 ## Tecnologías Utilizadas
